@@ -18,5 +18,6 @@
 | 2026-W47 | 新型储能 | [本周报告](reports/2026-W47-energy-storage.md) |
 | 2026-W48 | 半导体设备 | [本周报告](reports/2026-W48-semiconductor-equipment.md) |
 | 2026-W49 | AI 算力基础设施 | [周报](reports/2026-W49-ai-infrastructure.md) |
+| 2026-W51 | 新能源汽车供应链 | [周报](reports/2026-W51-ev-supply-chain.md) |
 
 完整目录见 [reports/INDEX.md](reports/INDEX.md)，预测与复盘见 [forecasts/FORECAST_LEDGER.md](forecasts/FORECAST_LEDGER.md)。
